@@ -6,6 +6,7 @@ import { Routes,Route } from 'react-router-dom';
 import About from './pages/About';
 import Contacts from './pages/Contacts';
 import NotFound from './pages/NotFound';
+import Category from './pages/Category';
 
 function App() 
 {
@@ -21,6 +22,7 @@ function App()
                   <Route index element={ <Home /> } />
                   <Route path="about" element={<About about={ ABOUT } /> } />
                   <Route path="contacts" element={ <Contacts /> } />
+                  <Route path="category/:name" element={ <Category /> } />
                   <Route path="*" element={ <NotFound /> } />
               </Route>
           </Routes>
