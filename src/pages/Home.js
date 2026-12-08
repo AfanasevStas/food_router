@@ -1,6 +1,7 @@
 import { useState,useEffect } from 'react';
 import { getAllCategories } from '../api';
 import CategoryList from '../components/CategoryList';
+import Preloader from '../components/Preloader';
 
 function Home()
 {
@@ -29,7 +30,13 @@ function Home()
 	return (
 		<div className="wrap">
 			{/*<h1>Food router homepage</h1>*/}
-			<CategoryList catalog={ catalog } />
+			{
+				catalog.lenth == 0
+				?
+				<Preloader />
+				:
+				<CategoryList catalog={catalog} />
+			}
 		</div>
 	)
 }

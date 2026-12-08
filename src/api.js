@@ -10,7 +10,7 @@ const getAllCategories = async () =>
 
 const getMealByID = async (id) =>
 {
-	const response = await fetch(API_URL + 'lookup?i=' + id);
+	const response = await fetch(API_URL + 'lookup.php?i=' + id);
 	return await response.json();
 }
 
